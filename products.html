@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Products - MyShop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="logo">
+            <h1>MyShop</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#" class="active">Products</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="#" id="profile-link">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Products Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Electronics Collection</h2>
+            <p>Discover the latest electronic devices at unbeatable prices</p>
+        </div>
+    </section>
+    
+    <!-- Filter and Sort Section -->
+    <section class="filter-section">
+        <div class="filter-container">
+            <div class="filter-group">
+                <label for="category">Category:</label>
+                <select id="category">
+                    <option>All Categories</option>
+                    <option>Smartphones</option>
+                    <option>Laptops</option>
+                    <option>Tablets</option>
+                    <option>Smart Watches</option>
+                    <option>Headphones</option>
+                    <option>Cameras</option>
+                    <option>Gaming</option>
+                    <option>Home Appliances</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="brand">Brand:</label>
+                <select id="brand">
+                    <option>All Brands</option>
+                    <option>Apple</option>
+                    <option>Samsung</option>
+                    <option>Sony</option>
+                    <option>Microsoft</option>
+                    <option>Google</option>
+                    <option>Amazon</option>
+                    <option>Xiaomi</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="price">Price Range:</label>
+                <select id="price">
+                    <option>All Prices</option>
+                    <option>Under $100</option>
+                    <option>$100 - $500</option>
+                    <option>$500 - $1000</option>
+                    <option>Above $1000</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="sort">Sort By:</label>
+                <select id="sort">
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Popularity</option>
+                    <option>Newest Arrivals</option>
+                    <option>Customer Rating</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid Section -->
+    <section class="products-page">
+        <h2>All Electronics</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="https://toppng.com/uploads/preview/titanium-iphone-15-pro-series-png-11695078001swsv99nvl6.webp" alt="iPhone 15 Pro">
+                <h3>iPhone 15 Pro</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(128)</span>
+                </div>
+                <p class="product-price">$999.99</p>
+                <p class="product-description">Latest iPhone with A17 Pro chip, titanium design, and advanced camera system.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-badge">Sale</div>
+                <img src="https://consumer.bluestarindia.com/cdn/shop/files/1_ID512NNURS-IDUFrontView.png?v=1738313101" alt="Split AC">
+                <h3>Split Air Conditioner</h3>
+                <div class="product-rating">
+                    <span>★★★★☆</span>
+                    <span>(42)</span>
+                </div>
+                <p class="product-price">$399.99 <span class="original-price">$499.99</span></p>
+                <p class="product-description">1.5 Ton 5 Star Split AC with inverter technology for energy efficiency.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://www.pngarts.com/files/8/Apple-Watch-PNG-Image-Background.png" alt="Apple Watch">
+                <h3>Apple Watch Series 9</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(89)</span>
+                </div>
+                <p class="product-price">$399.00</p>
+                <p class="product-description">Advanced health monitoring, fitness tracking, and smart notifications.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-badge">Popular</div>
+                <img src="https://w7.pngwing.com/pngs/1008/244/png-transparent-laptop-sony-vaio-s-series-sony-vaio-z-series-laptop-model-netbook-computer-laptop.png" alt="Sony Laptop">
+                <h3>Sony VAIO Laptop</h3>
+                <div class="product-rating">
+                    <span>★★★★☆</span>
+                    <span>(67)</span>
+                </div>
+                <p class="product-price">$1,299.00</p>
+                <p class="product-description">15.6" 4K display, Intel i7 processor, 16GB RAM, 1TB SSD.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="https://rukminim2.flixcart.com/image/480/640/kfbfr0w0/television/g/u/n/samsung-ua55tu8000kxxl-original-imafvs8fq3g2tpzt.jpeg?q=90" alt="Samsung Smart TV">
+                <h3>Samsung 55" 4K Smart TV</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(142)</span>
+                </div>
+                <p class="product-price">$699.99</p>
+                <p class="product-description">Crystal UHD 4K resolution with Smart TV capabilities and voice control.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-badge">Best Seller</div>
+                <img src="https://shopatsc.com/cdn/shop/products/2500x2500_Black_3.jpg?v=1694415813" alt="Wireless Headphones">
+                <h3>Sony WH-1000XM5</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(215)</span>
+                </div>
+                <p class="product-price">$349.99</p>
+                <p class="product-description">Industry-leading noise cancellation, 30-hour battery life, premium sound.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 7 -->
+            <div class="product-card">
+                <img src="https://images-cdn.ubuy.co.in/66f085a87560fa593d292e88-nintendo-switch-oled-sw-oled-model.jpg" alt="Nintendo Switch">
+                <h3>Nintendo Switch OLED</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(187)</span>
+                </div>
+                <p class="product-price">$349.00</p>
+                <p class="product-description">7-inch OLED screen, 64GB storage, includes two Joy-Con controllers.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 8 -->
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="https://www.justcanon.in/cdn/shop/files/EOSR5MarkIIBodyTop.jpg?v=1722262067" alt="Digital Camera">
+                <h3>Canon EOS R5</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(93)</span>
+                </div>
+                <p class="product-price">$3,899.00</p>
+                <p class="product-description">45MP full-frame mirrorless camera with 8K video recording.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 9 -->
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsmc7ZNEMURnYBXqwmX3hWlMazKA4dBY_MDg&s" alt="iPad Pro">
+                <h3>iPad Pro 12.9"</h3>
+                <div class="product-rating">
+                    <span>★★★★☆</span>
+                    <span>(76)</span>
+                </div>
+                <p class="product-price">$1,099.00</p>
+                <p class="product-description">M2 chip, Liquid Retina XDR display, 128GB storage.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 10 -->
+            <div class="product-card">
+                <div class="product-badge">Sale</div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvGlkpUZN7lPzFsTTzrJ7btW93Mk7YkV7aDg&s" alt="Xbox Series X">
+                <h3>Xbox Series X</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(204)</span>
+                </div>
+                <p class="product-price">$449.99 <span class="original-price">$499.99</span></p>
+                <p class="product-description">1TB SSD, 4K gaming, 120 FPS, with Xbox Wireless Controller.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 11 -->
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXJ3frGDMP2kPL8T8AMEanAUmF_ev_ZR29Iw&s" alt="Bluetooth Speaker">
+                <h3>JBL Charge 5</h3>
+                <div class="product-rating">
+                    <span>★★★★☆</span>
+                    <span>(132)</span>
+                </div>
+                <p class="product-price">$129.99</p>
+                <p class="product-description">Waterproof portable speaker with 20 hours battery life.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+            
+            <!-- Product 12 -->
+            <div class="product-card">
+                <div class="product-badge">Popular</div>
+                <img src="https://pngimg.com/uploads/drone/drone_PNG77.png" alt="Drone">
+                <h3>DJI Mini 3 Pro</h3>
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <span>(156)</span>
+                </div>
+                <p class="product-price">$759.00</p>
+                <p class="product-description">4K video, 3-axis gimbal, 47-minute flight time.</p>
+                <div class="product-actions">
+                    <button class="btn add-to-cart">Add to Cart</button>
+                    <button class="btn wishlist-btn">♡</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pagination -->
+        <div class="pagination">
+            <button class="btn">Previous</button>
+            <span class="page-numbers">
+                <button class="btn page-btn active">1</button>
+                <button class="btn page-btn">2</button>
+                <button class="btn page-btn">3</button>
+                <button class="btn page-btn">4</button>
+            </span>
+            <button class="btn">Next</button>
+        </div>
+    </section>
+
+    <!-- Profile Settings Section -->
+    <section class="profile-settings" id="profile-section" style="display: none;">
+        <div class="profile-container">
+            <div class="profile-header">
+                <h2>My Profile</h2>
+                <button class="close-btn" id="close-profile">&times;</button>
+            </div>
+            
+            <div class="profile-content">
+                <div class="profile-info">
+                    <div class="avatar">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile Picture" id="profile-pic">
+                        <button class="btn" id="change-pic-btn" style="margin-top: 10px; padding: 8px 15px;">Change Photo</button>
+                    </div>
+                    <div class="user-details">
+                        <h3 id="display-name">John Doe</h3>
+                        <p id="display-email">john.doe@example.com</p>
+                        <p id="display-phone">+1 234 567 8900</p>
+                    </div>
+                </div>
+                
+                <div class="profile-menu">
+                    <ul>
+                        <li class="active" data-section="personal-info"><a href="#">Personal Information</a></li>
+                        <li data-section="my-orders"><a href="#">My Orders</a></li>
+                        <li data-section="wishlist"><a href="#">Wishlist</a></li>
+                        <li data-section="addresses"><a href="#">Addresses</a></li>
+                        <li data-section="payment-methods"><a href="#">Payment Methods</a></li>
+                        <li data-section="coupons"><a href="#">Coupons</a></li>
+                        <li data-section="notifications"><a href="#">Notifications</a></li>
+                        <li data-section="account-settings"><a href="#">Account Settings</a></li>
+                    </ul>
+                </div>
+                
+                <div class="profile-form">
+                    <!-- Personal Information Form -->
+                    <div class="form-section active" id="personal-info-section">
+                        <h3>Personal Information</h3>
+                        <form id="personal-info-form">
+                            <div class="form-group">
+                                <label for="fullname">Full Name</label>
+                                <input type="text" id="fullname" value="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" value="john.doe@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" value="+1 234 567 8900">
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <select id="gender">
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob">
+                            </div>
+                            <button type="submit" class="btn">Save Changes</button>
+                        </form>
+                    </div>
+                    
+                    <!-- My Orders Section -->
+                    <div class="form-section" id="my-orders-section" style="display: none;">
+                        <h3>My Orders</h3>
+                        <div class="orders-list">
+                            <div class="order-item">
+                                <div class="order-details">
+                                    <h4>Order #12345</h4>
+                                    <p>Date: Oct 15, 2023</p>
+                                    <p>Status: Delivered</p>
+                                    <p>Total: $999.99</p>
+                                </div>
+                                <button class="btn">View Details</button>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-details">
+                                    <h4>Order #12344</h4>
+                                    <p>Date: Sep 22, 2023</p>
+                                    <p>Status: Shipped</p>
+                                    <p>Total: $399.99</p>
+                                </div>
+                                <button class="btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wishlist Section -->
+                    <div class="form-section" id="wishlist-section" style="display: none;">
+                        <h3>My Wishlist</h3>
+                        <div class="wishlist-items">
+                            <div class="wishlist-item">
+                                <img src="https://toppng.com/uploads/preview/titanium-iphone-15-pro-series-png-11695078001swsv99nvl6.webp" alt="iPhone 15 Pro">
+                                <div class="wishlist-details">
+                                    <h4>iPhone 15 Pro</h4>
+                                    <p>$999.99</p>
+                                </div>
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Addresses Section -->
+                    <div class="form-section" id="addresses-section" style="display: none;">
+                        <h3>My Addresses</h3>
+                        <div class="addresses-list">
+                            <div class="address-item">
+                                <h4>Home Address</h4>
+                                <p>123 Main Street</p>
+                                <p>City, State 12345</p>
+                                <p>Country</p>
+                                <button class="btn">Edit</button>
+                                <button class="btn">Delete</button>
+                            </div>
+                            <div class="address-item">
+                                <h4>Work Address</h4>
+                                <p>456 Business Ave</p>
+                                <p>City, State 67890</p>
+                                <p>Country</p>
+                                <button class="btn">Edit</button>
+                                <button class="btn">Delete</button>
+                            </div>
+                            <button class="btn" id="add-address-btn">Add New Address</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Payment Methods Section -->
+                    <div class="form-section" id="payment-methods-section" style="display: none;">
+                        <h3>Payment Methods</h3>
+                        <div class="payment-methods-list">
+                            <div class="payment-method">
+                                <h4>Credit Card</h4>
+                                <p>**** **** **** 1234</p>
+                                <p>Expires: 12/25</p>
+                                <button class="btn">Edit</button>
+                                <button class="btn">Delete</button>
+                            </div>
+                            <button class="btn" id="add-payment-btn">Add Payment Method</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Coupons Section -->
+                    <div class="form-section" id="coupons-section" style="display: none;">
+                        <h3>My Coupons</h3>
+                        <div class="coupons-list">
+                            <div class="coupon-item">
+                                <h4>WELCOME10</h4>
+                                <p>10% off on orders above $50</p>
+                                <p>Expires: Dec 31, 2023</p>
+                            </div>
+                            <div class="coupon-item">
+                                <h4>SAVE20</h4>
+                                <p>$20 off on orders above $100</p>
+                                <p>Expires: Nov 30, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Notifications Section -->
+                    <div class="form-section" id="notifications-section" style="display: none;">
+                        <h3>Notification Preferences</h3>
+                        <div class="notification-settings">
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox" checked> Order updates
+                                </label>
+                            </div>
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox" checked> Promotional offers
+                                </label>
+                            </div>
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox"> New product alerts
+                                </label>
+                            </div>
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox" checked> Newsletter
+                                </label>
+                            </div>
+                            <button class="btn">Save Preferences</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Account Settings Section -->
+                    <div class="form-section" id="account-settings-section" style="display: none;">
+                        <h3>Account Settings</h3>
+                        <div class="account-settings">
+                            <div class="setting-item">
+                                <h4>Change Password</h4>
+                                <button class="btn" id="change-password-btn">Change Password</button>
+                            </div>
+                            <div class="setting-item">
+                                <h4>Privacy Settings</h4>
+                                <button class="btn">Manage Privacy</button>
+                            </div>
+                            <div class="setting-item">
+                                <h4>Deactivate Account</h4>
+                                <button class="btn" style="background-color: #dc3545;">Deactivate Account</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+
+    <!-- Footer -->
+    <footer>
+        <center><p>© 2025 MyShop. All Rights Reserved.</p></center>
+    </footer>
+
+    
+
+</body>
+</html>

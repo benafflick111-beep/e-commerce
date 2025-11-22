@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - MyShop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="logo">
+            <h1>MyShop</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="#" id="profile-link">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Checkout Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Checkout</h2>
+            <p>Complete your purchase securely</p>
+        </div>
+    </section>
+    
+    <!-- Checkout Section -->
+    <section class="checkout-page">
+        <div class="checkout-container">
+            <div class="checkout-form">
+                <h2>Billing Information</h2>
+                <form id="billing-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="state">State</label>
+                            <input type="text" id="state" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="zip">ZIP Code</label>
+                            <input type="text" id="zip" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="country">Country</label>
+                        <select id="country" required>
+                            <option value="">Select Country</option>
+                            <option value="us">United States</option>
+                            <option value="ca">Canada</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="au">Australia</option>
+                            <option value="in">India</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label>
+                            <input type="checkbox" id="shipping-address">
+                            Shipping address is same as billing address
+                        </label>
+                    </div>
+                </form>
+                
+                <h2>Shipping Method</h2>
+                <div class="shipping-methods">
+                    <div class="shipping-option">
+                        <label>
+                            <input type="radio" name="shipping" value="standard" checked>
+                            <div class="shipping-details">
+                                <h4>Standard Shipping</h4>
+                                <p>5-7 business days</p>
+                                <p class="shipping-price">Free</p>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="shipping-option">
+                        <label>
+                            <input type="radio" name="shipping" value="express">
+                            <div class="shipping-details">
+                                <h4>Express Shipping</h4>
+                                <p>2-3 business days</p>
+                                <p class="shipping-price">$9.99</p>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="shipping-option">
+                        <label>
+                            <input type="radio" name="shipping" value="overnight">
+                            <div class="shipping-details">
+                                <h4>Overnight Shipping</h4>
+                                <p>1 business day</p>
+                                <p class="shipping-price">$19.99</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                
+                <h2>Payment Method</h2>
+                <div class="payment-methods">
+                    <div class="payment-option">
+                        <label>
+                            <input type="radio" name="payment" value="credit" checked>
+                            <div class="payment-details">
+                                <h4>Credit/Debit Card</h4>
+                                <p>Pay with Visa, Mastercard, or American Express</p>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="payment-option">
+                        <label>
+                            <input type="radio" name="payment" value="paypal">
+                            <div class="payment-details">
+                                <h4>PayPal</h4>
+                                <p>Pay with your PayPal account</p>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="payment-option">
+                        <label>
+                            <input type="radio" name="payment" value="apple">
+                            <div class="payment-details">
+                                <h4>Apple Pay</h4>
+                                <p>Pay with Apple Pay</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <div class="payment-option">
+                        <label>
+                            <input type="radio" name="payment" value="paypal">
+                            <div class="payment-details">
+                                <h4>Gand</h4>
+                                <p>do gante me $400 </p>
+                            </div>
+                        </label>
+                    </div>
+                    <!-- <div class="payment-option">
+                        <label>
+                            <input type="radio" name="payment" value="paypal">
+                            <div class="payment-details">
+                                <h4>Teri Ke sath Ghapa ghap</h4>
+                                <p>Ak rat ke $1000</p>
+                            </div>
+                        </label>
+                    </div> -->
+                
+                <!-- Credit Card Form -->
+                <div class="credit-card-form">
+                    <h3>Credit Card Information</h3>
+                    <div class="form-group">
+                        <label for="card-number">Card Number</label>
+                        <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry">Expiry Date</label>
+                            <input type="text" id="expiry" placeholder="MM/YY" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="card-name">Name on Card</label>
+                        <input type="text" id="card-name" required>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-items">
+                    <!-- Order Item 1 -->
+                    <div class="summary-item">
+                        <div class="item-info">
+                            <h4>iPhone 15 Pro</h4>
+                            <p>1 × $999.99</p>
+                        </div>
+                        <div class="item-total">
+                            <p>$999.99</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Order Item 2 -->
+                    <div class="summary-item">
+                        <div class="item-info">
+                            <h4>Split Air Conditioner</h4>
+                            <p>1 × $399.99</p>
+                        </div>
+                        <div class="item-total">
+                            <p>$399.99</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Order Item 3 -->
+                    <div class="summary-item">
+                        <div class="item-info">
+                            <h4>Apple Watch Series 9</h4>
+                            <p>1 × $399.00</p>
+                        </div>
+                        <div class="item-total">
+                            <p>$399.00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>$1,798.98</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>Free</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span>$125.93</span>
+                    </div>
+                    <div class="summary-row discount">
+                        <span>Discount (WELCOME10)</span>
+                        <span>-$180.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span>$1,744.91</span>
+                    </div>
+                </div>
+                
+                <div class="order-actions">
+                    <button class="btn place-order">Place Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal" id="confirmation-modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Order Confirmed!</h2>
+                <button class="close-btn" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="confirmation-icon">
+                    <span>✓</span>
+                </div>
+                <h3>Thank you for your purchase!</h3>
+                <p>Your order has been placed successfully.</p>
+                <p>Order Number: <strong>#ORD-789456</strong></p>
+                <p>A confirmation email has been sent to your email address.</p>
+                <div class="modal-actions">
+                    <a href="index.html" class="btn">Continue Shopping</a>
+                    <a href="#" class="btn">View Order Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Settings Section -->
+    <section class="profile-settings" id="profile-section" style="display: none;">
+        <div class="profile-container">
+            <div class="profile-header">
+                <h2>My Profile</h2>
+                <button class="close-btn" id="close-profile">&times;</button>
+            </div>
+            
+            <div class="profile-content">
+                <div class="profile-info">
+                    <div class="avatar">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile Picture" id="profile-pic">
+                        <button class="btn" id="change-pic-btn" style="margin-top: 10px; padding: 8px 15px;">Change Photo</button>
+                    </div>
+                    <div class="user-details">
+                        <h3 id="display-name">John Doe</h3>
+                        <p id="display-email">john.doe@example.com</p>
+                        <p id="display-phone">+1 234 567 8900</p>
+                    </div>
+                </div>
+                
+                <div class="profile-menu">
+                    <ul>
+                        <li class="active" data-section="personal-info"><a href="#">Personal Information</a></li>
+                        <li data-section="my-orders"><a href="#">My Orders</a></li>
+                        <li data-section="wishlist"><a href="#">Wishlist</a></li>
+                        <li data-section="addresses"><a href="#">Addresses</a></li>
+                        <li data-section="payment-methods"><a href="#">Payment Methods</a></li>
+                        <li data-section="coupons"><a href="#">Coupons</a></li>
+                        <li data-section="notifications"><a href="#">Notifications</a></li>
+                        <li data-section="account-settings"><a href="#">Account Settings</a></li>
+                    </ul>
+                </div>
+                
+                <div class="profile-form">
+                    <!-- Personal Information Form -->
+                    <div class="form-section active" id="personal-info-section">
+                        <h3>Personal Information</h3>
+                        <form id="personal-info-form">
+                            <div class="form-group">
+                                <label for="fullname">Full Name</label>
+                                <input type="text" id="fullname" value="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" value="john.doe@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" value="+1 234 567 8900">
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <select id="gender">
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob">
+                            </div>
+                            <button type="submit" class="btn">Save Changes</button>
+                        </form>
+                    </div>
+                    
+                    <!-- My Orders Section -->
+                    <div class="form-section" id="my-orders-section" style="display: none;">
+                        <h3>My Orders</h3>
+                        <div class="orders-list">
+                            <div class="order-item">
+                                <div class="order-details">
+                                    <h4>Order #12345</h4>
+                                    <p>Date: Oct 15, 2023</p>
+                                    <p>Status: Delivered</p>
+                                    <p>Total: $999.99</p>
+                                </div>
+                                <button class="btn">View Details</button>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-details">
+                                    <h4>Order #12344</h4>
+                                    <p>Date: Sep 22, 2023</p>
+                                    <p>Status: Shipped</p>
+                                    <p>Total: $399.99</p>
+                                </div>
+                                <button class="btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wishlist Section -->
+                    <div class="form-section" id="wishlist-section" style="display: none;">
+                        <h3>My Wishlist</h3>
+                        <div class="wishlist-items">
+                            <div class="wishlist-item">
+                                <img src="https://toppng.com/uploads/preview/titanium-iphone-15-pro-series-png-11695078001swsv99nvl6.webp" alt="iPhone 15 Pro">
+                                <div class="wishlist-details">
+                                    <h4>iPhone 15 Pro</h4>
+                                    <p>$999.99</p>
+                                </div>
+                                <button class="btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Addresses Section -->
+                    <div class="form-section" id="addresses-section" style="display: none;">
+                        <h3>My Addresses</h3>
+                        <div class="addresses-list">
+                            <div class="address-item">
+                                <h4>Home Address</h4>
+                                <p>123 Main Street</p>
+                                <p>City, State 12345</p>
+                                <p>Country</p>
+                                <button class="btn">Edit</button>
+                                <button class="btn">Delete</button>
+                            </div>
+                            <div class="address-item">
+                                <h4>Work Address</h4>
+                                <p>456 Business Ave</p>
+                                <p>City, State 67890</p>
+                                <p>Country</p>
+                                <button class="btn">Edit</button>
+                                <button class="btn">Delete</button>
+                            </div>
+                            <button class="btn" id="add-address-btn">Add New Address</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Payment Methods Section -->
+                    <div class="form-section" id="payment-methods-section" style="display: none;">
+                        <h3>Payment Methods</h3>
+                        <div class="payment-methods-list">
+                            <div class="payment-method">
+                                <h4>Credit Card</h4>
+                                <p>**** **** **** 1234</p>
+                                <p>Expires: 12/25</p>
+                                <button class="btn">Edit</button>
+                                <button class="btn">Delete</button>
+                            </div>
+                            <button class="btn" id="add-payment-btn">Add Payment Method</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Coupons Section -->
+                    <div class="form-section" id="coupons-section" style="display: none;">
+                        <h3>My Coupons</h3>
+                        <div class="coupons-list">
+                            <div class="coupon-item">
+                                <h4>WELCOME10</h4>
+                                <p>10% off on orders above $50</p>
+                                <p>Expires: Dec 31, 2023</p>
+                            </div>
+                            <div class="coupon-item">
+                                <h4>SAVE20</h4>
+                                <p>$20 off on orders above $100</p>
+                                <p>Expires: Nov 30, 2023</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Notifications Section -->
+                    <div class="form-section" id="notifications-section" style="display: none;">
+                        <h3>Notification Preferences</h3>
+                        <div class="notification-settings">
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox" checked> Order updates
+                                </label>
+                            </div>
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox" checked> Promotional offers
+                                </label>
+                            </div>
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox"> New product alerts
+                                </label>
+                            </div>
+                            <div class="notification-item">
+                                <label>
+                                    <input type="checkbox" checked> Newsletter
+                                </label>
+                            </div>
+                            <button class="btn">Save Preferences</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Account Settings Section -->
+                    <div class="form-section" id="account-settings-section" style="display: none;">
+                        <h3>Account Settings</h3>
+                        <div class="account-settings">
+                            <div class="setting-item">
+                                <h4>Change Password</h4>
+                                <button class="btn" id="change-password-btn">Change Password</button>
+                            </div>
+                            <div class="setting-item">
+                                <h4>Privacy Settings</h4>
+                                <button class="btn">Manage Privacy</button>
+                            </div>
+                            <div class="setting-item">
+                                <h4>Deactivate Account</h4>
+                                <button class="btn" style="background-color: #dc3545;">Deactivate Account</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <center><p>© 2025 MyShop. All Rights Reserved.</p></center>
+    </footer>
+
+    
+
+</body>
+</html>
